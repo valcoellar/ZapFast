@@ -31,4 +31,4 @@ A collection of retro-terminal, sci-fi HUD, and dimmed slate color themes create
 
 1. Download the `.json` theme file(s) you want to use from this repository (or clone the repo):
    ```bash
-   git clone [https://github.com/valcoellar/](https://github.com/valcoellar/)<your-repo-name>.git
+ 
